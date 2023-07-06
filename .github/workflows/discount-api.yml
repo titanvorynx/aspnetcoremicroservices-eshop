@@ -15,7 +15,7 @@ on:
     branches: [ "main" ]
     paths:
     - src/Services/Discount/**
-    - .github/workflows/catalog-api.yml
+    - .github/workflows/discount-api.yml
 
 env:
   SERVICE: discount.api
